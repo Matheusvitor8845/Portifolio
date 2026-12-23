@@ -1,12 +1,7 @@
 # Portfólio | Matheus Vitor
 
 Portfólio pessoal de Matheus Vitor, em transição para o desenvolvimento front-end.
-
-## Projetos em destaque
-
-- [Lunelle](https://matheusvitor8845.github.io/site_lunelle/): site de uma marca de skincare
-- [Beco Streetwear](https://matheusvitor8845.github.io/Beco_Streetwear/): landing page de loja streetwear
-- [Doutor Destino](https://matheusvitor8845.github.io/doutor-destino-site/): site interativo sobre o personagem
+Link:https://matheusvitor8845.github.io/Portifolio/
 
 ## Tecnologias
 
